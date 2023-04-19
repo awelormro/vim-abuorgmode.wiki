@@ -1,0 +1,17 @@
+* Orgmode basic syntax
+
+Orgmode has tons of features to customize the way of note taking, the basics are the following:
+
+=*bold text*=
+
+#+BEGIN_SRC org
+=monospaced text=
+#+END_SRC
+
+#+BEGIN_SRC org
+~source code text~
+#+END_SRC
+
+=/italics/=
+
+/italicized text/
