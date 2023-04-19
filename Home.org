@@ -1,0 +1,3 @@
+* Welcome to the vim-abuorgmode wiki!
+
+Here we are going to explain some of the features in a detailed way to show all the features added, such as allow pandoc conversion, diary management, citation management via fzf-bibtex, new ctags configuration (for the moment) and explain the normal way to add and manage files, not only for task management, also to use in academic or note taking situations.
