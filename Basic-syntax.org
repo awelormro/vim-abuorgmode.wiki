@@ -1,5 +1,7 @@
 * Orgmode basic syntax
 
+** Basic Syntax
+
 Orgmode has tons of features to customize the way of note taking, the basics are the following:
 
 =*bold text*=
@@ -15,3 +17,14 @@ Orgmode has tons of features to customize the way of note taking, the basics are
 =/italics/=
 
 /italicized text/
+
+** Lists
+
+   This is one of the most interesting features using orgmode
+
+- Unlabeled List element 1
+  - Nested list item 1
+  - Nested list item 2
+- Unlabeled List element 2
+  - Nested list item 1
+  - Nested list item 2
