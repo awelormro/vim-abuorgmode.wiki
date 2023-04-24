@@ -1,3 +1,10 @@
+* Prerequisites
+
+- Assure to have python and/or python3 support enabled.
+
+
+* Dependencies
+
 For the correct plugin work, you will need the following requirements:
 
 Install the speeddating, NrrwRgn, vim-syntaxrange, calendar-vim, utl.vim, and calendar-vim, the following is the installing using vim-plug:
@@ -24,4 +31,3 @@ Plugin 'inkarkat/vim-SyntaxRange'
 Plugin 'vim-scripts/Tagbar'
 #+END_SRC
 
-And must assure to have python and/or python3 support enabled.
