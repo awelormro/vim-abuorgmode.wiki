@@ -1,0 +1,17 @@
+** My fold is missing
+
+Verify if the nrrwrgn plugin is the correct (Check Installation section), and also verify the foldmethod (use =set foldmethod?=), some plugins like fastfold disable the expression fold method used by Orgmode, if that's your case, it's necessary to invoke the plug method again, put the following in your config file:
+
+#+BEGIN_SRC vim
+autocmd FileType org setlocal foldmethod=expr
+#+END_SRC
+
+** The calendar plugin is not working
+
+Verify you have installed the vim-calendar plugin used
+
+** I cannot complete the bibliography files
+
+Currently, there is no native autocompletion for bib files, you can use 
+[[https://github.com/msprev/fzf-bibtex][fzf-bibtex]] to get things done, check [[https://github.com/msprev/fzf-bibtex/issues/23][this issue]] in case you cannot execute it when it's installed via go.
+
