@@ -22,6 +22,17 @@ Orgmode has tons of features to customize the way of note taking, the basics are
 
    This is one of the most interesting features using orgmode
 
+#+BEGIN_SRC org
+- Unlabeled List element 1
+  - Nested list item 1
+  - Nested list item 2
+- Unlabeled List element 2
+  - Nested list item 1
+  - Nested list item 2
+#+END_SRC
+
+And it renders similar to this
+
 - Unlabeled List element 1
   - Nested list item 1
   - Nested list item 2
