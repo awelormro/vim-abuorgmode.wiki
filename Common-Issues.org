@@ -15,3 +15,30 @@ Verify you have installed the vim-calendar plugin used
 Currently, there is no native autocompletion for bib files, you can use 
 [[https://github.com/msprev/fzf-bibtex][fzf-bibtex]] to get things done, check [[https://github.com/msprev/fzf-bibtex/issues/23][this issue]] in case you cannot execute it when it's installed via go.
 
+** Latex syntax is very slow
+
+For performance, there are some solutions you can apply to it, there will be ordered from the less radical to the most:
+
+- If you have vimtex installed in your vim/neovim configuration, just disable the vimtex syntax to improve a better performance
+
+#+BEGIN_SRC vim
+let g:vimtex_syntax_enabled=0
+#+END_SRC
+
+- You can disable relative number and/or cursorline
+- You can add some options to improve speed to your configuration:
+
+#+BEGIN_SRC vim
+syntax sync linebreaks=2
+syntax sync minlines=10
+set ttimeoutlen=10
+set noscrollbind
+let g:vimsyn_maxlines=40
+syntax sync lines=40
+#+END_SRC
+
+or directly disable the latex syntax adding this to your config:
+
+#+BEGIN_SRC vim
+let g:org_tex_disabled=1
+#+END_SRC
